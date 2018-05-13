@@ -12,3 +12,6 @@
 * https://sass-guidelin.es/#the-7-1-pattern
 * https://scotch.io/tutorials/using-sass-with-the-angular-cli
 * https://github.com/angular/angular-cli/wiki/stories-css-preprocessors
+
+# Bootstrap
+* https://github.com/ng-bootstrap/ng-bootstrap
