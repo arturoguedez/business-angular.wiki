@@ -6,6 +6,8 @@
 * https://ng-bootstrap.github.io/#/components/alert/examples
 * https://angular.io/guide/architecture
 * https://codeburst.io/using-google-analytics-with-angular-25c93bffaa18
+* https://angular.io/guide/forms
+* https://angular.io/guide/form-validation
 
 
 # SASS
