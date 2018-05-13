@@ -14,6 +14,7 @@
 * https://github.com/angular/angular-cli/wiki/stories-css-preprocessors
 
 # Bootstrap
+* https://getbootstrap.com/docs/4.0/utilities/colors/
 * https://github.com/ng-bootstrap/ng-bootstrap
 * http://getbootstrap.com/docs/4.1/getting-started/introduction/
 * https://ng-bootstrap.github.io/#/getting-started
