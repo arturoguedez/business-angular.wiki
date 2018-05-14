@@ -21,3 +21,6 @@
 * http://getbootstrap.com/docs/4.1/getting-started/introduction/
 * https://ng-bootstrap.github.io/#/getting-started
 * https://getbootstrap.com/docs/4.1/examples/
+
+# Storage
+* https://github.com/cyrilletuzi/angular-async-local-storage
